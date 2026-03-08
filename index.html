@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MG Store | Experiencia Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dynamic-theme">
+
+
+
+    <!-- NAVEGACIÓN FLOTANTE -->
+    <header class="dynamic-nav">
+        <div class="nav-container">
+            <a href="#" class="logo-container">
+                <img src="logo.jpg" alt="MG Store Logo" class="nav-logo">
+            </a>
+            <div class="nav-links">
+                <a href="#tienda">Catálogo</a>
+                <a href="#trade-in">Trade-In</a>
+                <a href="#contacto" class="btn-glow">Contactar</a>
+                <button class="cart-toggle" id="cartToggle">
+                    🛒 <span class="cart-count">0</span>
+                </button>
+            </div>
+            <button class="menu-btn">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HYPE HERO SECTION -->
+    <section class="hype-hero" id="inicio">
+
+        <!-- FONDOS ANIMADOS (FOTOS DEL CATÁLOGO) -->
+        <div class="marquee-background">
+            <div class="marquee-row marquee-row-1" id="mq-1"></div>
+            <div class="marquee-row marquee-row-2" id="mq-2" style="animation-direction: reverse;"></div>
+            <div class="marquee-row marquee-row-3" id="mq-3"></div>
+        </div>
+
+        <!-- OVERLAY OSCURO PARA DAR CONTRASTE -->
+        <div class="hero-overlay"></div>
+
+        <!-- HERO MAIN FLEX CONTAINER -->
+        <div class="container hero-content-flex">
+
+            <!-- LEFT BRANDING -->
+            <div class="hero-brand-left fade-in-up">
+                <h1 class="brand-huge-text">MG<br><span class="outline-text">STORE</span></h1>
+                <p class="brand-subline">Tu tienda definitiva en Asunción, Paraguay.</p>
+                <a href="#tienda" class="btn-glow large mt-4">EXPLORAR CATÁLOGO</a>
+            </div>
+
+            <!-- RIGHT MOCKUP -->
+            <div class="hero-right-visual fade-in-up">
+                <div class="mockup-glow"></div>
+                <div class="phone-mockup">
+                    <div class="phone-notch">
+                        <div class="camera"></div>
+                        <div class="speaker"></div>
+                    </div>
+                    <div class="phone-screen">
+                        <img src="logo.jpg" alt="MG Store Logo" class="screen-logo">
+                        <h2 class="screen-title">MÁXIMA<br>ENERGÍA.</h2>
+                        <p class="screen-subtitle">El mejor de Paraguay.</p>
+                        <a href="#tienda" class="screen-btn">VER AHORA</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CINTA DE ALERTAS (INFERIOR HERO) -->
+
+
+
+    <!-- SECCIÓN TIENDA (DINÁMICA) -->
+    <section id="tienda" class="section h-tienda">
+        <div class="container section-header">
+            <h2 class="glitch-title" data-text="Nuestro Stock">Nuestro Stock</h2>
+            <div class="dynamic-filters">
+                <button class="filter-btn active" data-filter="all">Tiro Todo</button>
+                <button class="filter-btn" data-filter="nuevos">Nuevos</button>
+                <button class="filter-btn" data-filter="usados">Pre-Owned</button>
+            </div>
+        </div>
+
+        <div class="container product-grid">
+            <!-- 1 -->
+            <div class="hype-card" data-category="nuevos" data-name="iPhone 15 Pro Max" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge new-badge">NEW</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194709.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 15 Pro Max</h3>
+                    <p class="hype-price">Stock Disponible</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="hype-card" data-category="nuevos" data-name="iPhone 15 Pro" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge new-badge">NEW</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194721.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 15 Pro</h3>
+                    <p class="hype-price">Premium Choice</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 3 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 14 Pro Max" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194726.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 14 Pro Max</h3>
+                    <p class="hype-price">Como Nuevo</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 4 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 14 Pro" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194826.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 14 Pro</h3>
+                    <p class="hype-price">Oferta Especial</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 5 -->
+            <div class="hype-card" data-category="nuevos" data-name="iPhone 15" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge new-badge">NEW</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194831.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 15</h3>
+                    <p class="hype-price">Última Generación</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 6 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 13 Pro Max" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194837.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 13 Pro Max</h3>
+                    <p class="hype-price">Calidad Garantizada</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 7 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 13 Pro" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194845.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 13 Pro</h3>
+                    <p class="hype-price">Impecable</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 8 -->
+            <div class="hype-card" data-category="nuevos" data-name="iPhone SE" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge new-badge">NEW</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194851.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone SE</h3>
+                    <p class="hype-price">Potencia Compacta</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 9 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 12 Pro Max" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194906.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 12 Pro Max</h3>
+                    <p class="hype-price">Gran Pantalla</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 10 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 12" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194912.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 12</h3>
+                    <p class="hype-price">Clásico Moderno</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 11 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 11 Pro" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194919.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 11 Pro</h3>
+                    <p class="hype-price">Excelente Cámara</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 12 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 11" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194924.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 11</h3>
+                    <p class="hype-price">Muy Querido</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 13 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone XR" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194929.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone XR</h3>
+                    <p class="hype-price">Color y Estilo</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 14 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 8 Plus" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194934.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 8 Plus</h3>
+                    <p class="hype-price">Botón Home</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 15 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 7" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194939.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 7</h3>
+                    <p class="hype-price">Compacto</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 16 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone X" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194944.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone X</h3>
+                    <p class="hype-price">Revolucionario</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+            <!-- 17 -->
+            <div class="hype-card" data-category="usados" data-name="iPhone 13 Normal" data-price="Consultar">
+                <div class="card-glow-bg"></div>
+                <div class="card-content">
+                    <div class="hype-badge used-badge">PRE-OWNED</div>
+                    <img src="catalogo/Screenshot 2026-03-07 194952.png" alt="iPhone" class="hype-img">
+                    <h3 class="hype-name">iPhone 13 Normal</h3>
+                    <p class="hype-price">Equilibrio Puro</p>
+                    <button class="add-to-cart-btn">AÑADIR AL CARRITO</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRADE-IN CINEMÁTICO -->
+    <section id="trade-in" class="h-trade">
+        <div class="trade-bg-text">TRADE-IN</div>
+        <div class="container trade-wrapper">
+            <div class="trade-info fade-in-up">
+                <h2 class="massive-text">CAMBIÁ <br><span class="highlight-text">TÚ CELU.</span></h2>
+                <p>Usá tu iPhone actual como forma de pago. Vení, lo tasamos en el momento y salís con uno nuevo.</p>
+                <a href="https://wa.me/595990000000" class="btn-glow large mt-2">COTIZAR AHORA</a>
+            </div>
+            <div class="trade-visuals fade-in-up">
+                <div class="trade-img-stack">
+                    <img src="trade_in_hero_iphone.png" alt="Trade In iPhones" class="trade-main-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER PREMIUM -->
+    <footer id="contacto" class="h-footer">
+        <div class="container h-footer-grid">
+            <div class="f-brand fade-in-up">
+                <h2 class="f-logo">MG<br>STORE</h2>
+                <p>Tu tienda definitiva en Asunción, Paraguay. Calidad garantizada en cada equipo.</p>
+            </div>
+            <div class="f-contact fade-in-up">
+                <h3>Contacto Rápido</h3>
+                <div class="f-cta-group">
+                    <p class="f-label">NUESTROS NÚMEROS:</p>
+                    <div class="wa-numbers">
+                        <a href="https://wa.me/595992327104" target="_blank" class="f-wa-pulsing">
+                            <span>+595 992 327104</span>
+                        </a>
+                        <a href="https://wa.me/595982220909" target="_blank" class="f-wa-pulsing secondary">
+                            <span>+595 982 220909</span>
+                        </a>
+                        <a href="https://wa.me/595981333558" target="_blank" class="f-wa-pulsing secondary">
+                            <span>+595 981 333558</span>
+                        </a>
+                    </div>
+                    <a href="https://maps.app.goo.gl/oteL4aEFzwPD3Tkf6" target="_blank" class="btn-location mt-2">
+                        📍 VER UBICACIÓN EN MAPS
+                    </a>
+                </div>
+                <div class="social-links-premium">
+                    <a href="https://www.instagram.com/iphone__mgstore/" target="_blank" class="s-link"
+                        data-name="INSTAGRAM">INSTAGRAM</a>
+                    <a href="https://wa.me/595992327104" target="_blank" class="s-link"
+                        data-name="WHATSAPP">WHATSAPP</a>
+                </div>
+            </div>
+        </div>
+        <div class="f-bottom">
+            <p>&copy; 2026 MG Store Paraguay. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>TU CARRITO</h2>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Items populated by JS -->
+            <p class="empty-msg">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>TOTAL APROX:</span>
+                <span id="cartTotal">A consultar</span>
+            </div>
+            <button class="btn-finalize" id="finalizeOrder">REALIZAR PEDIDO (WHATSAPP)</button>
+        </div>
+    </div>
+
+    <!-- BOTÓN WHATSAPP FLOTANTE -->
+    <a href="https://wa.me/595992327104" target="_blank" class="floating-wa-btn" aria-label="Contactar por WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon">
+    </a>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>
